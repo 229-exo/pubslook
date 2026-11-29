@@ -16,6 +16,7 @@ def pub_page(p):
 HTML="""<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
 <title>PubsLook V12.4 PRO</title><meta name='theme-color' content='#000000'><link rel='manifest' href='data:application/json,{"name":"PubsLook","short_name":"PubsLook","display":"standalone","background_color":"#000","theme_color":"#000","start_url":"/"}'>
 <meta name='apple-mobile-web-app-capable' content='yes'><meta name='apple-mobile-web-app-status-bar-style' content='black'><link rel='apple-touch-icon' href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="black"/><text x="50" y="65" font-size="45" text-anchor="middle" fill="%23FFD700" font-weight="bold">P</text></svg>'>
+<link rel='stylesheet' href='/amelio.css'>
 <style>
 *{box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#f8f8f8;margin:0;padding-bottom:78px;overflow-x:hidden}
 .header{position:sticky;top:0;z-index:20;background:#fff;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
