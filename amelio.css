@@ -1,0 +1,43 @@
+/* PUBSLOOK V12.5 - AMELIO DESIGN + VIDEO */
+
+/* Stories - plus espacées, plus propres */
+.stories{
+  gap:16px !important;
+  padding:16px 14px 14px !important;
+}
+.story{ width:72px !important; }
+.story .ring{ width:64px !important; height:64px !important; }
+.story b{ font-size:11px !important; margin-top:6px !important; }
+
+/* Texte qui ne déborde plus */
+.post-text{
+  line-height:1.55 !important;
+  overflow-wrap:anywhere !important;
+  word-break:break-word !important;
+}
+.price{
+  white-space:nowrap !important;
+  overflow:hidden !important;
+  text-overflow:ellipsis !important;
+}
+
+/* Vidéo - plus stable, plus belle */
+.videoWrap{ background:#000 !important; border-radius:0 !important; }
+.post-video{
+  background:#000 !important;
+  object-fit:contain !important;
+  max-height:480px !important;
+}
+.playOverlay span{
+  width:68px !important; height:68px !important;
+  font-size:30px !important;
+  box-shadow:0 4px 15px rgba(0,0,0,0.5) !important;
+}
+
+/* Boutons plus grands, plus faciles à cliquer */
+.actions button{ padding:12px 8px !important; font-size:14px !important; }
+.contact a, .contact button{ padding:13px 6px !important; }
+
+/* Feed plus aéré */
+.post{ margin-bottom:2px !important; }
+.create{ padding:14px !important; }
